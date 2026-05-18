@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+  min-height: 100vh;
+}
+
+.auth-container {
+  width: 420px;
+  margin: 80px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.auth-container h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 12px 0;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.auth-container input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.3);
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-container button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.auth-container p {
+  margin-top: 20px;
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.dashboard h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+.dashboard button {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 8px;
+  font-weight: 600;
+}
+
+.box {
+  background: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.box h2 {
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.card {
+  background: #f8fafc;
+  padding: 18px;
+  margin: 12px 0;
+  border-radius: 14px;
+  border-left: 5px solid #3b82f6;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  color: #1e293b;
+}
+
+.card p {
+  margin: 6px 0;
+  color: #475569;
+}
+
+pre {
+  white-space: pre-wrap;
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 12px;
+  color: #1e293b;
+}
+
+@media (max-width: 768px) {
+  .auth-container {
+    width: 90%;
+    margin: 40px auto;
+    padding: 25px;
+  }
+
+  .auth-container h1 {
+    font-size: 28px;
+  }
+}
